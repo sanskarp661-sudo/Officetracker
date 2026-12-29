@@ -59,7 +59,11 @@
    "title": "Save yesterday's timesheet",
    "why": "Two rows have no hours yet.",
    "keys": [],
-   "due": "By 10:30 am"
+   "due": "By 10:30 am",
+   "src": {
+    "app": "Email",
+    "text": "a sample Email message"
+   }
   },
   {
    "id": "b",
@@ -68,7 +72,11 @@
    "keys": [
     "DEMO-12"
    ],
-   "due": "Due today"
+   "due": "Due today",
+   "src": {
+    "app": "Jira",
+    "text": "a sample Jira message"
+   }
   },
   {
    "id": "c",
@@ -78,7 +86,11 @@
     "DEMO-7"
    ],
    "due": "Was due Monday",
-   "late": true
+   "late": true,
+   "src": {
+    "app": "Jira",
+    "text": "a sample Jira message"
+   }
   },
   {
    "id": "d",
@@ -87,7 +99,11 @@
    "keys": [
     "DEMO-15"
    ],
-   "due": "Tomorrow"
+   "due": "Tomorrow",
+   "src": {
+    "app": "Teams",
+    "text": "a sample Teams message"
+   }
   },
   {
    "id": "e",
@@ -96,7 +112,11 @@
    "keys": [
     "DEMO-18"
    ],
-   "due": "Friday"
+   "due": "Friday",
+   "src": {
+    "app": "Teams",
+    "text": "a sample Teams message"
+   }
   }
  ],
  "drafts": [
@@ -292,5 +312,37 @@
   }
  ],
  "historyNote": "",
- "note": "All names, tickets and numbers here are samples."
+ "note": "All names, tickets and numbers here are samples.",
+ "wins": [
+  {
+   "id": "s1",
+   "date": "2026-01-14",
+   "text": "Led the invoice test plan",
+   "impact": "Two bugs were found before the client demo.",
+   "key": "DEMO-12"
+  },
+  {
+   "id": "s2",
+   "date": "2026-01-08",
+   "text": "Imported the item master",
+   "impact": "The client could start testing three days early.",
+   "key": "DEMO-3"
+  }
+ ],
+ "reports": [
+  {
+   "date": "2026-01-14",
+   "delivered": [
+    "DEMO-12: tested tax on 10 invoices.",
+    "DEMO-15: set up approval roles."
+   ],
+   "risks": [
+    "DEMO-7 waits for sample data."
+   ],
+   "plan": [
+    "Run the client demo.",
+    "Finish the returns guide by Friday."
+   ]
+  }
+ ]
 }
