@@ -1,0 +1,3 @@
+# Your real work data. Never commit it to this public repository.
+my-data.json
+*.private.json

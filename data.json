@@ -1,0 +1,294 @@
+{
+ "date": "2026-01-15",
+ "mode": "morning",
+ "updated": "9:45 am",
+ "next": "today, about 7:45 pm",
+ "headline": "Finish the invoice test before lunch",
+ "summary": "The invoice test is due today. Two timesheet rows still need hours.",
+ "links": {
+  "jira": "",
+  "keka": ""
+ },
+ "stops": [
+  {
+   "time": "10:00",
+   "label": "Team standup"
+  },
+  {
+   "time": "11:30",
+   "label": "Client demo"
+  },
+  {
+   "time": "15:00",
+   "label": "Design review and sprint planning",
+   "clash": "2 calls overlap"
+  },
+  {
+   "time": "17:00",
+   "label": "Focus time"
+  },
+  {
+   "time": "20:00",
+   "label": "Timesheet and review"
+  }
+ ],
+ "figures": [
+  {
+   "n": 24,
+   "label": "open tickets"
+  },
+  {
+   "n": 2,
+   "label": "past their due date",
+   "bad": true
+  },
+  {
+   "n": 1,
+   "label": "due today"
+  },
+  {
+   "n": 7,
+   "label": "closed yesterday"
+  }
+ ],
+ "todo": [
+  {
+   "id": "a",
+   "title": "Save yesterday's timesheet",
+   "why": "Two rows have no hours yet.",
+   "keys": [],
+   "due": "By 10:30 am"
+  },
+  {
+   "id": "b",
+   "title": "Finish the invoice test",
+   "why": "The client demo at 11:30 depends on it.",
+   "keys": [
+    "DEMO-12"
+   ],
+   "due": "Due today"
+  },
+  {
+   "id": "c",
+   "title": "Agree a new date for the stock report",
+   "why": "It is waiting for sample data from the warehouse team.",
+   "keys": [
+    "DEMO-7"
+   ],
+   "due": "Was due Monday",
+   "late": true
+  },
+  {
+   "id": "d",
+   "title": "Reply about user access",
+   "why": "The client asked which roles can approve orders.",
+   "keys": [
+    "DEMO-15"
+   ],
+   "due": "Tomorrow"
+  },
+  {
+   "id": "e",
+   "title": "Write the returns guide",
+   "why": "Training starts next week.",
+   "keys": [
+    "DEMO-18"
+   ],
+   "due": "Friday"
+  }
+ ],
+ "drafts": [
+  {
+   "to": "the project manager",
+   "text": "Hi, the stock report is waiting for sample data. Can we move the date to Thursday? I'll share an update tomorrow."
+  }
+ ],
+ "timesheet": {
+  "date": "2026-01-14",
+  "note": "One row for each piece of work. Hours marked in red still need filling.",
+  "rows": [
+   {
+    "id": "1",
+    "project": "Sample project",
+    "task": "Invoice testing",
+    "keys": [
+     "DEMO-12"
+    ],
+    "hours": "3:00",
+    "comment": "DEMO-12: 1) Tested tax on 10 invoices. 2) Logged 2 bugs. 3) Shared the results.",
+    "basis": "Hours match the ticket."
+   },
+   {
+    "id": "2",
+    "project": "Sample project",
+    "task": "Order approval setup",
+    "keys": [
+     "DEMO-15"
+    ],
+    "hours": "2:30",
+    "comment": "DEMO-15: 1) Set up approval roles. 2) Tested with 3 users.",
+    "basis": "Hours match the ticket."
+   },
+   {
+    "id": "3",
+    "project": "Sample project",
+    "task": "Client questions",
+    "keys": [],
+    "hours": "",
+    "comment": "1) Answered access questions. 2) Shared the updated process flow.",
+    "basis": "Add your hours and a ticket ID.",
+    "check": true
+   },
+   {
+    "id": "4",
+    "project": "Internal",
+    "task": "Training notes",
+    "keys": [
+     "DEMO-18"
+    ],
+    "hours": "",
+    "comment": "DEMO-18: Drafted the first section of the returns guide.",
+    "basis": "Add your hours.",
+    "check": true
+   }
+  ]
+ },
+ "review": {
+  "date": "2026-01-14",
+  "closed": [
+   {
+    "key": "DEMO-3",
+    "text": "Item master import"
+   },
+   {
+    "key": "DEMO-9",
+    "text": "Purchase order print format"
+   },
+   {
+    "key": "DEMO-11",
+    "text": "Customer credit limit"
+   }
+  ],
+  "pending": [
+   {
+    "key": "DEMO-7",
+    "text": "Stock report, waiting for data"
+   },
+   {
+    "key": "DEMO-12",
+    "text": "Invoice testing"
+   }
+  ],
+  "good": [
+   {
+    "text": "You logged each bug with steps and a screenshot."
+   }
+  ],
+  "improve": [
+   {
+    "text": "Tell the project manager about delays before the due date."
+   }
+  ]
+ },
+ "career": {
+  "focus": "This month's goal: lead one client demo from start to finish.",
+  "steps": [
+   {
+    "name": "Own a module",
+    "note": "You run order management.",
+    "state": "done"
+   },
+   {
+    "name": "Lead a demo",
+    "note": "Present the invoice flow.",
+    "state": "now"
+   },
+   {
+    "name": "Get sign-off",
+    "note": "Close the open test points.",
+    "state": "next"
+   },
+   {
+    "name": "Mentor someone",
+    "note": "Help a new consultant.",
+    "state": "next"
+   }
+  ]
+ },
+ "history": [
+  {
+   "date": "2026-01-03",
+   "closed": 4,
+   "open": 30,
+   "overdue": 2
+  },
+  {
+   "date": "2026-01-04",
+   "closed": 6,
+   "open": 30,
+   "overdue": 2
+  },
+  {
+   "date": "2026-01-05",
+   "closed": 3,
+   "open": 29,
+   "overdue": 2
+  },
+  {
+   "date": "2026-01-06",
+   "closed": 7,
+   "open": 29,
+   "overdue": 2
+  },
+  {
+   "date": "2026-01-07",
+   "closed": 5,
+   "open": 28,
+   "overdue": 2
+  },
+  {
+   "date": "2026-01-08",
+   "closed": 8,
+   "open": 28,
+   "overdue": 2
+  },
+  {
+   "date": "2026-01-09",
+   "closed": 2,
+   "open": 27,
+   "overdue": 2
+  },
+  {
+   "date": "2026-01-10",
+   "closed": 6,
+   "open": 27,
+   "overdue": 2
+  },
+  {
+   "date": "2026-01-11",
+   "closed": 9,
+   "open": 26,
+   "overdue": 2
+  },
+  {
+   "date": "2026-01-12",
+   "closed": 5,
+   "open": 26,
+   "overdue": 2
+  },
+  {
+   "date": "2026-01-13",
+   "closed": 4,
+   "open": 25,
+   "overdue": 2
+  },
+  {
+   "date": "2026-01-14",
+   "closed": 7,
+   "open": 25,
+   "overdue": 2
+  }
+ ],
+ "historyNote": "",
+ "note": "All names, tickets and numbers here are samples."
+}
