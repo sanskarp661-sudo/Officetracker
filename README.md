@@ -1,6 +1,6 @@
-# Office tracker
+# Sanskar's assistant
 
-A daily work dashboard with a to-do list, timesheet, review and growth plan. It is a plain web page with no build step.
+A personal work assistant with a daily briefing, tasks, reminders, notes, a focus timer, a timesheet and a review. It is a plain web page with no build step.
 
 ## Put it online
 
@@ -17,6 +17,10 @@ To make ticket IDs and shortcuts open your own tools, add this to your file:
 ```json
 "links": { "jira": "https://your-company.atlassian.net", "keka": "https://your-company.keka.com" }
 ```
+
+## What the assistant understands
+
+This website version runs in the browser without AI. Type a ticket number or name to search, or start with `add task`, `remind me to` or `note`. Reminders appear only while the page is open.
 
 ## Run it on your computer
 
